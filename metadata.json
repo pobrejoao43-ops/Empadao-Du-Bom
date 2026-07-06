@@ -1,0 +1,6 @@
+{
+  "name": "Empadão Du Bom",
+  "description": "Catálogo online gourmet de empadas e empadões artesanais com carrinho de compras e envio de pedidos via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
